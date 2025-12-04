@@ -1,0 +1,33 @@
+{
+  "id": "metrify",
+  "title": "Metrify - DnD5e Converter",
+  "version": "1.0.0",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "13"
+  },
+  "url": "https://github.com/RenanMatias/metrify",
+  "manifest": "https://github.com/RenanMatias/metrify/releases/latest/download/module.json",
+  "download": "https://github.com/RenanMatias/metrify/releases/latest/download/module.zip",
+  "authors": [
+    {
+      "name": "RenanMatias",
+      "flags": {}
+    }
+  ],
+  "relationships": {
+    "systems": [
+      {
+        "id": "dnd5e",
+        "type": "system",
+        "compatibility": {
+          "minimum": "4.0.0"
+        }
+      }
+    ]
+  },
+  "esmodules": [
+    "scripts/main.js"
+  ],
+  "description": "Adds a button to Actor sheets to convert Imperial units to Metric for DnD5e."
+}
